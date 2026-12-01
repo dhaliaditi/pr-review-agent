@@ -80,12 +80,3 @@ PYTHONPATH=src python -m pytest tests -q
 ## Why this project
 
 It is a small, focused version of my PhD work on cognitive debt in AI-generated code: code that is hard to understand, hard to verify, or easy to get wrong later. The agent flags exactly that, instead of style nits.
-
-## Push to GitHub
-
-```bash
-git init
-git add .
-git commit -m "PR Review Agent: free-LLM code review for cognitive debt"
-gh repo create pr-review-agent --public --source=. --push
-```
