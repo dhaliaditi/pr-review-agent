@@ -1,0 +1,17 @@
+diff --git a/auth.py b/auth.py
+--- a/auth.py
++++ b/auth.py
+@@ -1,4 +1,25 @@
++api_key = "sk-secret-12345"
++
++def login(user, password, remember_me, redirect_url, otp_code, device_id):
++    try:
++        if user:
++            if password:
++                if remember_me:
++                    # TODO: fix this later, it is broken for some users
++                    x = "this is a very long line that goes on and on and on and on and on and on and on and on and on and on"
++                    return True
++    except:
++        pass
++    return False
